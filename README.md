@@ -2,7 +2,7 @@
 
 **A Claude skill that works out what you actually mean, finds what you didn't know to ask for, and turns it into a precise professional spec you can approve before anything gets built. It teaches you the industry terms as you go.**
 
-> **Status: v2.0.0-beta.1.** The design is implemented. The blind evaluation against V1 and no-skill (see [`evals/`](evals/)) hasn't been run yet, so treat the quality claims below as goals, not measurements. Feedback and failing cases are very welcome.
+> **Status: v2.0.0.** Hand-checked against the key cases in [`evals/`](evals/) (precise requests, audio-only input, uncovered safety-relevant domains, contradictory voice notes). The full blind comparison against V1 and no-skill has **not been run yet**, so quality claims here are design goals, not measurements. Failing cases and feedback are very welcome.
 
 ## The problem
 
@@ -30,7 +30,7 @@ It scales itself: a precise request gets done with no ceremony; a vague feature 
 
 > **You:** the save button feels slow and i dont want people to think its frozen
 >
-> **Intent Translator:** I think the real issue is that nothing visibly happens for about a second after Save, so it looks broken. (I checked: the handler waits for the server with no feedback.) I'll make the screen show "Saved" immediately and quietly confirm in the background. If saving fails, it goes back and says "Couldn't save, try again" with your text intact. Double-clicks won't save twice.
+> **Intent Translator:** I think the real issue is that nothing visibly happens for about a second after Save, so it looks broken. (I'm assuming that for now; if I can see your code I'll check it first and tell you what I actually found.) I'll make the screen show "Saved" immediately and quietly confirm in the background. If saving fails, it goes back and says "Couldn't save, try again" with your text intact. Double-clicks won't save twice.
 > "feels slow" → **perceived latency**: how fast it *seems*, which can improve even when the real work takes the same time. "feels instant" → **optimistic UI**: show the result first, confirm after.
 > *(This suits a notes app, where failures are rare and reversible. For payments I'd confirm first instead.)* Say "not that" and I'll undo it.
 
@@ -87,7 +87,7 @@ Design principles:
 
 ## Evaluation
 
-[`evals/`](evals/) contains 12 realistic cases (beginner and expert, vague and precise, project-grounded, multimodal, contradictory voice notes, and an uncovered safety-relevant domain), a 14-metric rubric with a release rule, and a 20-query trigger set. The plan is a blind comparison of no skill vs V1 vs V2, plus a downstream test: which *build* matches what the author meant. Results will be published when run.
+[`evals/`](evals/) contains 12 realistic cases (beginner and expert, vague and precise, project-grounded, multimodal, contradictory voice notes, and an uncovered safety-relevant domain), a 14-metric rubric with a release rule, and a 20-query trigger set. The plan is a blind comparison of no skill vs V1 vs V2, plus a downstream test: which *build* matches what the author meant. Results will be published when run; until then, treat V2 as unmeasured.
 
 ## Contributing
 

@@ -1,6 +1,6 @@
 # Intent Translator V2: Design Proposal
 
-Status: **implemented in v2.0.0-beta.1.** This document is the design rationale. The open decisions in section 9 were resolved with their recommended defaults (D1 light tier proceeds with a stated interpretation unless data, money, security or irreversible; D2 ask once before writing `SPEC.md`; D3 no persistent glossary; D4 single skill; D5 optional script with fallback; D6 flag and warn). The evaluation in section 10 has been set up in `evals/` but the blind comparison has **not yet been run**, so V2 is released as a beta.
+Status: **implemented in v2.0.0.** This document is the design rationale. The open decisions in section 9 were resolved with their recommended defaults (D1 light tier proceeds with a stated interpretation unless data, money, security or irreversible; D2 ask once before writing `SPEC.md`; D3 no persistent glossary; D4 single skill; D5 optional script with fallback; D6 flag and warn). The evaluation in section 10 has been set up in `evals/` but the blind comparison has **not yet been run**, and V2's advantage is unmeasured. The release notes and README say so.
 Author's stance: where the brief left a choice open, the choice was made and the reason given.
 
 ---

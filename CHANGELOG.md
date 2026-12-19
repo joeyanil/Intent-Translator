@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.0.0
+
+Promoted from v2.0.0-beta.1 after a hand check of the key cases in `evals/`. The blind comparison against V1 and no-skill has not been run, so V2's advantage is a design goal, not a measurement.
+
+### Fixed
+- The main worked example (in `SKILL.md` and the README) said "I checked: the handler waits…", which could teach the model to claim an inspection it never did when no project is available. It now states the assumption and says it would check the code first if it could see it.
+
 ## v2.0.0-beta.1
 
 V2 rebuilds the skill around reasoning rather than vocabulary. Design rationale: `docs/DESIGN.md`. **Status: beta.** The evaluation suite is in `evals/` but the blind comparison against V1 and no-skill has not been run yet.
