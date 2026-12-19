@@ -1,0 +1,82 @@
+[
+  {
+    "query": "the checkout button feels laggy and i dont know what to tell the dev",
+    "should_trigger": true
+  },
+  {
+    "query": "make my landing page feel more premium, it looks cheap right now",
+    "should_trigger": true
+  },
+  {
+    "query": "here's a screen recording, the menu animation feels off but i cant explain why",
+    "should_trigger": true
+  },
+  {
+    "query": "i want an app like airbnb but for boats, where do I even start",
+    "should_trigger": true
+  },
+  {
+    "query": "my youtube short feels boring, people drop at 3 seconds",
+    "should_trigger": true
+  },
+  {
+    "query": "the boss fight hits feel weak, can you make combat satisfying",
+    "should_trigger": true
+  },
+  {
+    "query": "ok so im not technical but i want the site to feel like a real app, what should I be asking for",
+    "should_trigger": true
+  },
+  {
+    "query": "clean up this voice note into a proper spec before you build anything: [rambling transcript]",
+    "should_trigger": true
+  },
+  {
+    "query": "lighting in my 3D scene looks flat and fake, make it realistic",
+    "should_trigger": true
+  },
+  {
+    "query": "it works sometimes and crashes other times, I dont know how to describe it",
+    "should_trigger": true
+  },
+  {
+    "query": "change the font size of h1 to 32px",
+    "should_trigger": false
+  },
+  {
+    "query": "write a python function that parses ISO dates",
+    "should_trigger": false
+  },
+  {
+    "query": "what is the difference between TCP and UDP",
+    "should_trigger": false
+  },
+  {
+    "query": "fix this TypeError: undefined is not a function in line 42",
+    "should_trigger": false
+  },
+  {
+    "query": "translate this paragraph into Spanish",
+    "should_trigger": false
+  },
+  {
+    "query": "add a column 'created_at' timestamp default now() to the orders table",
+    "should_trigger": false
+  },
+  {
+    "query": "convert this video to mp4 at 1080p with ffmpeg",
+    "should_trigger": false
+  },
+  {
+    "query": "summarize this article for me",
+    "should_trigger": false
+  },
+  {
+    "query": "rename the variable foo to userCount across the project",
+    "should_trigger": false
+  },
+  {
+    "query": "write a unit test for the add() function",
+    "should_trigger": false
+  }
+]
